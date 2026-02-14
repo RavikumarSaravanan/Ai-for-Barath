@@ -1,86 +1,118 @@
 
-# NextGenBuilders AI
+# KiroLearn AI
 
-AI-powered learning and productivity assistant for students, developers, and lifelong learners.
+### AI for Learning & Developer Productivity
 
-## Overview
+**AWS AI for Bharat Hackathon**
 
-NextGenBuilders AI helps users learn concepts faster, debug code efficiently, and improve developer productivity through intelligent AI assistance. Built for hackathons and rapid development, it provides personalized explanations, code assistance, and knowledge organization.
+---
 
-## Problem Statement
+## 🚀 Overview
 
-Students and developers struggle with:
-- Understanding complex technical concepts
-- Navigating large documentation and codeases
+KiroLearn AI is an AI-powered learning and developer productivity assistant designed to help students, beginners, and professionals learn faster and work smarter. It provides simplified explanations, code understanding, debugging assistance, and intelligent summarization using AI.
+
+---
+
+## 🎯 Problem Statement
+
+Learners and developers struggle with:
+- Understanding complex concepts quickly
+- Navigating large documentation and codebases
 - Debugging errors efficiently
-- Learning new technologies quickly
+- Learning new technologies in limited time
 
-## Key Features
+Traditional learning methods are often static, time-consuming, and not personalized.
 
-### Learning Assistant
-- Explain concepts in simple language
-- Step-by-step explanations
-- Generate examples
-- Provide summaries and revision notes
+---
 
-### Developer Productivity Tools
-- Explain code line by line
-- Debug errors and suggest fixes
-- Generate sample or boilerplate code
-- Convert logic or pseudocode into code
+## 💡 Solution
 
-### Knowledge Organization
-- Summarize long content
-- Save learning notes
-- Suggest learning paths and skill roadmaps
+KiroLearn AI uses Artificial Intelligence to:
+- Explain concepts in simple, step-by-step language
+- Assist developers with code explanation and debugging
+- Summarize large content into concise notes
+- Improve overall learning speed and productivity
 
-## Technology Stack
+---
 
-- **Frontend**: React.js, HTML, CSS, JavaScript
-- **Backend**: Node.js, Express.js
-- **AI/ML**: Large Language Model API (e.g., OpenAI)
-- **Database**: MongoDB / Firebase (optional)
-- **Deployment**: GitHub, Vercel / Render
+## ✨ Key Features
 
-## Target Users
+### 📘 Learning Assistant
+- Simple and step-by-step explanations
+- Example generation
+- Concept summarization
 
-- College students
-- Beginner developers
-- Working professionals
-- Self-learners
+### 👨‍💻 Developer Productivity
+- Code explanation
+- Debugging assistance
+- Logic-to-code generation
 
-## Getting Started
+### 🧠 Knowledge Management
+- Smart summaries
+- Learning notes
+- Skill roadmap suggestions
 
-(Instructions will be added as the project develops)
+---
 
-## Project Structure
+## 🏗️ System Architecture
+
+User → Web Interface → Backend API → AI Engine → Response to User
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **AI:** Large Language Model (LLM API)
+- **Database (Optional):** MongoDB / Firebase
+- **Deployment:** GitHub, Vercel / Render
+
+---
+
+## 📁 Repository Structure
 
 ```
-NextGenBuilders-ai/
-├── frontend/          # React.js application
-├── backend/           # Node.js/Express API
-├── .kiro/specs/       # Project specifications
-└── README.md
+Ai-for-Barath/
+│── README.md
+│── requirements.md
+│── design.md
+│── .kiro/
+│   └── specs/
+│       └── NextGenBuilders-ai/
+│           ├── requirements.md
+│           └── design.md
+│── frontend/
+│── backend/
 ```
 
-## Development
+---
 
-This project is built with a spec-driven development approach. See `.kiro/specs/NextGenBuilders-ai/` for detailed requirements and design documentation.
+## 📌 Hackathon Submission Notes
 
-## Future Enhancements
+- `requirements.md` and `design.md` are included as per mandatory instructions
+- Repository is structured using Kiro development methodology
+- Documentation-first approach followed
 
-- Voice-based interaction
+---
+
+## 🔮 Future Enhancements
+
+- Voice-based learning assistant
 - Mobile application
-- Personalized learning dashboards
-- Offline note storage
-- Integration with IDEs
+- IDE integration
+- Personalized dashboards
 
-## License
+---
 
-(To be determined)
+## 🏆 Team
 
-## Contributing
+**Team Name:** KiroLearn AI
 
-(Guidelines will be added)
-=======
-# Ai-for-Barath
+**Team Leader:** Ravi
+
+---
+
+## 📜 License
+
+This project is developed for hackathon and educational purposes.
