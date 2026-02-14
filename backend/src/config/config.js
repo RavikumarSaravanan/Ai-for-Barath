@@ -6,6 +6,9 @@ const config = {
   port: process.env.PORT || 5000,
   environment: process.env.NODE_ENV || 'development',
   
+  // Demo mode - set to true to use mock responses instead of OpenAI API
+  demoMode: process.env.DEMO_MODE === 'true',
+  
   llm: {
     apiKey: process.env.OPENAI_API_KEY,
     model: process.env.OPENAI_MODEL || 'gpt-3.5-turbo',

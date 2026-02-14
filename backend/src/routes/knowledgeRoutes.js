@@ -1,6 +1,6 @@
 import express from 'express';
 import sessionManager from '../services/SessionManager.js';
-import llmAPIClient from '../services/LLMAPIClient.js';
+import llmService from '../services/LLMService.js';
 import promptGenerator from '../services/PromptGenerator.js';
 import responseFormatter from '../services/ResponseFormatter.js';
 import rateLimiter from '../services/RateLimiter.js';
@@ -30,7 +30,7 @@ router.post('/summarize', async (req, res, next) => {
     sessionManager.updateActivity(sessionId);
 
     const prompt = promptGenerator.generateSummaryPrompt(content);
-    const llmResponse = await llmAPIClient.sendRequest(prompt);
+    const llmResponse = await llmService.sendRequest(prompt);
 
     rateLimiter.recordRequest(sessionId, llmResponse.tokensUsed);
     sessionManager.recordTokenUsage(sessionId, llmResponse.tokensUsed);
@@ -71,7 +71,7 @@ router.post('/learning-path', async (req, res, next) => {
     sessionManager.updateActivity(sessionId);
 
     const prompt = promptGenerator.generateLearningPathPrompt(skill, currentLevel);
-    const llmResponse = await llmAPIClient.sendRequest(prompt);
+    const llmResponse = await llmService.sendRequest(prompt);
 
     rateLimiter.recordRequest(sessionId, llmResponse.tokensUsed);
     sessionManager.recordTokenUsage(sessionId, llmResponse.tokensUsed);

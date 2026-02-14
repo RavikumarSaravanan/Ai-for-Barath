@@ -38,7 +38,8 @@ function App() {
     return (
       <div className="app-loading">
         <div className="spinner"></div>
-        <p>Initializing KiroLearn AI...</p>
+        <p>Initializing NextGenBuilders 
+ AI...</p>
       </div>
     );
   }
@@ -63,7 +64,8 @@ function App() {
     <Router>
       <div className="app">
         <header className="app-header">
-          <h1>🎓 KiroLearn AI</h1>
+          <h1>🎓 NextGenBuilders 
+ AI</h1>
           <p className="tagline">AI-Powered Learning & Developer Productivity</p>
         </header>
         

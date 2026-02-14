@@ -1,5 +1,6 @@
 
-# KiroLearn AI
+# NextGenBuilders 
+ AI
 
 ### AI for Learning & Developer Productivity
 
@@ -9,7 +10,8 @@
 
 ## 🚀 Overview
 
-KiroLearn AI is an AI-powered learning and developer productivity assistant designed to help students, beginners, and professionals learn faster and work smarter. It provides simplified explanations, code understanding, debugging assistance, and intelligent summarization using AI.
+NextGenBuilders 
+ AI is an AI-powered learning and developer productivity assistant designed to help students, beginners, and professionals learn faster and work smarter. It provides simplified explanations, code understanding, debugging assistance, and intelligent summarization using AI.
 
 ---
 
@@ -27,7 +29,8 @@ Traditional learning methods are often static, time-consuming, and not personali
 
 ## 💡 Solution
 
-KiroLearn AI uses Artificial Intelligence to:
+NextGenBuilders 
+ AI uses Artificial Intelligence to:
 - Explain concepts in simple, step-by-step language
 - Assist developers with code explanation and debugging
 - Summarize large content into concise notes

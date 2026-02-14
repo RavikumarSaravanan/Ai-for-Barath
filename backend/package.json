@@ -1,7 +1,9 @@
 {
-  "name": "kirolearn-ai-backend",
+  "name": "NextGenBuilders 
+-ai-backend",
   "version": "1.0.0",
-  "description": "KiroLearn AI Backend - API Server",
+  "description": "NextGenBuilders 
+ AI Backend - API Server",
   "main": "server.js",
   "type": "module",
   "dependencies": {

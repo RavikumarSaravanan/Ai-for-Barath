@@ -1,7 +1,9 @@
 {
-  "name": "kirolearn-ai-frontend",
+  "name": "NextGenBuilders 
+-ai-frontend",
   "version": "1.0.0",
-  "description": "KiroLearn AI Frontend - Learning and Developer Productivity Assistant",
+  "description": "NextGenBuilders 
+ AI Frontend - Learning and Developer Productivity Assistant",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",

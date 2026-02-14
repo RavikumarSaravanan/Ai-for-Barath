@@ -25,10 +25,27 @@ app.get('/health', (req, res) => {
   });
 });
 
+// API Key check endpoint (for debugging)
+app.get('/api/check-config', (req, res) => {
+  const apiKeyPresent = !!config.llm.apiKey;
+  const apiKeyValid = config.llm.apiKey && config.llm.apiKey !== 'your_openai_api_key_here';
+  const apiKeyLength = config.llm.apiKey ? config.llm.apiKey.length : 0;
+  const apiKeyPrefix = config.llm.apiKey ? config.llm.apiKey.substring(0, 10) + '...' : 'none';
+  
+  res.json({
+    apiKeyPresent,
+    apiKeyValid,
+    apiKeyLength,
+    apiKeyPrefix,
+    model: config.llm.model,
+    baseURL: config.llm.baseURL
+  });
+});
+
 // API Routes
 app.get('/api', (req, res) => {
   res.json({ 
-    message: 'KiroLearn AI API',
+    message: 'NextGenBuilders  AI API',
     version: '1.0.0',
     endpoints: {
       session: '/api/session',
@@ -50,7 +67,8 @@ app.use(errorHandler);
 // Start server
 const PORT = config.port;
 app.listen(PORT, () => {
-  console.log(`🚀 KiroLearn AI Backend running on port ${PORT}`);
+  console.log(`🚀 NextGenBuilders 
+ AI Backend running on port ${PORT}`);
   console.log(`📝 Environment: ${config.environment}`);
   console.log(`🌐 CORS enabled for: ${config.cors.origin}`);
 });

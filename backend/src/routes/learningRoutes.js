@@ -1,6 +1,6 @@
 import express from 'express';
 import sessionManager from '../services/SessionManager.js';
-import llmAPIClient from '../services/LLMAPIClient.js';
+import llmService from '../services/LLMService.js';
 import promptGenerator from '../services/PromptGenerator.js';
 import responseFormatter from '../services/ResponseFormatter.js';
 import rateLimiter from '../services/RateLimiter.js';
@@ -40,7 +40,7 @@ router.post('/explain', async (req, res, next) => {
     const prompt = promptGenerator.generateConceptPrompt(concept, requestType);
 
     // Call LLM API
-    const llmResponse = await llmAPIClient.sendRequest(prompt);
+    const llmResponse = await llmService.sendRequest(prompt);
 
     // Record request
     rateLimiter.recordRequest(sessionId, llmResponse.tokensUsed);
