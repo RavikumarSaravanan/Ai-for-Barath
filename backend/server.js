@@ -3,6 +3,10 @@ import cors from 'cors';
 import config from './src/config/config.js';
 import { errorHandler } from './src/middleware/errorHandler.js';
 import { requestLogger } from './src/middleware/requestLogger.js';
+import sessionRoutes from './src/routes/sessionRoutes.js';
+import learningRoutes from './src/routes/learningRoutes.js';
+import developerRoutes from './src/routes/developerRoutes.js';
+import knowledgeRoutes from './src/routes/knowledgeRoutes.js';
 
 const app = express();
 
@@ -21,7 +25,7 @@ app.get('/health', (req, res) => {
   });
 });
 
-// API Routes (will be added)
+// API Routes
 app.get('/api', (req, res) => {
   res.json({ 
     message: 'KiroLearn AI API',
@@ -34,6 +38,11 @@ app.get('/api', (req, res) => {
     }
   });
 });
+
+app.use('/api/session', sessionRoutes);
+app.use('/api/learning', learningRoutes);
+app.use('/api/developer', developerRoutes);
+app.use('/api/knowledge', knowledgeRoutes);
 
 // Error handling middleware (must be last)
 app.use(errorHandler);
