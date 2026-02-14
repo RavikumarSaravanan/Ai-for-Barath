@@ -107,9 +107,10 @@ Ai-for-Barath/
 
 ## 🏆 Team
 
-**Team Name:** KiroLearn AI
+**Team Name:** NextGenBuilders AI
 
-**Team Leader:** Ravi
+**Team Leader:** Ravikumar
+-Aakash
 
 ---
 
