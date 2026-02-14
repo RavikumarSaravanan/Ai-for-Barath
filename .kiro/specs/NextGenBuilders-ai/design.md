@@ -1,8 +1,8 @@
-# Design Document: KiroLearn AI
+# Design Document: NextGenBuilders AI
 
 ## Overview
 
-KiroLearn AI is a web-based AI-powered learning and productivity assistant that leverages Large Language Model APIs to provide intelligent educational support. The system follows a three-tier architecture with a React frontend, Node.js/Express backend, and integration with external LLM services.
+NextGenBuilders AI is a web-based AI-powered learning and productivity assistant that leverages Large Language Model APIs to provide intelligent educational support. The system follows a three-tier architecture with a React frontend, Node.js/Express backend, and integration with external LLM services.
 
 The design emphasizes simplicity, rapid response times, and seamless user experience while maintaining API usage efficiency and error resilience. The MVP focuses on core learning and development assistance features without requiring user authentication.
 
@@ -1036,7 +1036,7 @@ The testing strategy employs both unit testing and property-based testing to ens
 **Configuration Requirements**:
 - Minimum 100 iterations per property test
 - Each property test must reference its design document property
-- Tag format: `Feature: kirolearn-ai, Property {number}: {property_text}`
+- Tag format: `Feature: NextGenBuilders-ai, Property {number}: {property_text}`
 
 **Example Property Test Structure**:
 
@@ -1044,7 +1044,7 @@ The testing strategy employs both unit testing and property-based testing to ens
 // Backend property test example
 const fc = require('fast-check');
 
-describe('Feature: kirolearn-ai, Property 16: Note Management Round Trip', () => {
+describe('Feature: NextGenBuilders-ai, Property 16: Note Management Round Trip', () => {
   it('should retrieve saved notes with matching content', async () => {
     await fc.assert(
       fc.asyncProperty(

@@ -1,12 +1,12 @@
-# Requirements Document: KiroLearn AI
+# Requirements Document: NextGenBuilders AI
 
 ## Introduction
 
-KiroLearn AI is an AI-powered learning and productivity assistant designed to help students, beginners, and developers learn concepts faster, debug code efficiently, and improve productivity. The system provides simplified explanations, code assistance, debugging support, and knowledge organization through a web-based interface powered by Large Language Model APIs.
+NextGenBuilders AI is an AI-powered learning and productivity assistant designed to help students, beginners, and developers learn concepts faster, debug code efficiently, and improve productivity. The system provides simplified explanations, code assistance, debugging support, and knowledge organization through a web-based interface powered by Large Language Model APIs.
 
 ## Glossary
 
-- **System**: The KiroLearn AI application (frontend + backend + AI integration)
+- **System**: The NextGenBuilders AI application (frontend + backend + AI integration)
 - **User**: Any person interacting with the system (students, developers, self-learners)
 - **LLM_API**: Large Language Model API service (e.g., OpenAI API)
 - **Frontend**: React.js-based web interface

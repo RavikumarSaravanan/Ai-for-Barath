@@ -1,17 +1,17 @@
 
-# KiroLearn AI
+# NextGenBuilders AI
 
 AI-powered learning and productivity assistant for students, developers, and lifelong learners.
 
 ## Overview
 
-KiroLearn AI helps users learn concepts faster, debug code efficiently, and improve developer productivity through intelligent AI assistance. Built for hackathons and rapid development, it provides personalized explanations, code assistance, and knowledge organization.
+NextGenBuilders AI helps users learn concepts faster, debug code efficiently, and improve developer productivity through intelligent AI assistance. Built for hackathons and rapid development, it provides personalized explanations, code assistance, and knowledge organization.
 
 ## Problem Statement
 
 Students and developers struggle with:
 - Understanding complex technical concepts
-- Navigating large documentation and codebases
+- Navigating large documentation and codeases
 - Debugging errors efficiently
 - Learning new technologies quickly
 
@@ -56,7 +56,7 @@ Students and developers struggle with:
 ## Project Structure
 
 ```
-kirolearn-ai/
+NextGenBuilders-ai/
 ├── frontend/          # React.js application
 ├── backend/           # Node.js/Express API
 ├── .kiro/specs/       # Project specifications
@@ -65,7 +65,7 @@ kirolearn-ai/
 
 ## Development
 
-This project is built with a spec-driven development approach. See `.kiro/specs/kirolearn-ai/` for detailed requirements and design documentation.
+This project is built with a spec-driven development approach. See `.kiro/specs/NextGenBuilders-ai/` for detailed requirements and design documentation.
 
 ## Future Enhancements
 
