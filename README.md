@@ -1,3 +1,4 @@
+
 # KiroLearn AI
 
 AI-powered learning and productivity assistant for students, developers, and lifelong learners.
@@ -81,3 +82,5 @@ This project is built with a spec-driven development approach. See `.kiro/specs/
 ## Contributing
 
 (Guidelines will be added)
+=======
+# Ai-for-Barath
